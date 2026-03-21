@@ -27,12 +27,7 @@ The Online Book Store (Admin Module) is a web-based application designed to mana
 2. Book Management  
 3. Inventory Management  
 4. Database Management  
-5. Dashboard  
-
----
-
-## 🔹 Screenshots
-(Add images here)
+5. Dashboard
 
 ---
 
@@ -59,4 +54,4 @@ The Online Book Store (Admin Module) is a web-based application designed to mana
 ---
 
 ## 🔹 Author
-Your Name
+Jainam Jain
